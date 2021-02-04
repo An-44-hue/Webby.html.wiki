@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="description" content="cosmetics" keywords="Eye lashes,Eye liners,Mascara,Eye Shadow Palette" />
+        <link rel="stylesheet" href="Syntax.css" >
+        <title>ANJOLAOLUWA COSMETICS BEAUTY SHOP</title>  
+        <div class="form___group">
+         <input type="text" class="form__input" placeholder="Full Name" id="Name" required>
+         <label for="Full Name" class="form___label">Full Name</label>
+        </div>
+        <div class="form___group">
+            <input type="text" class="form__input" placeholder="Email Address" id="Name" required>
+            <label for="Email Address" class="form___label">Email Address</label>
+        </div>
+        <ul class="headings"> 
+            <div class="contact">
+                <li><a href="Contact us.html">Contact us</a></li>
+          </div> 
+           <nav class="Accessories">
+                <li><a href="Accessories.html">Accessories</a></li>
+           </nav> 
+            <div2 class="Prices of makeup">
+                    <li><a href="Prices.html">Prices</a></li>
+            </div2>
+            <div3 class="Services">
+                <li><a href="Services.html">Services</a></li>
+            </div3>
+            <header class="ABOUT">
+                    <li><a href="About us.html">About us</a></li>
+            </header>
+        </ul> 
+        <img src="dream2.jpg" />
+        <img src="Image.jpg" />  <img src="cos2.jpg" />
+    <body>
+        <h1>Welcome to our Beauty Stores</h1>
+        <img src="brand.jfif"/>
+        <p>A place where your inner beauty can be revealed</p>
+        <img src="image2.jpg" />
+    </body>
+    <p>WELCOME!!!!!!!</p>
+     <img src="eyliner.jpg">
+     <img src="Palette.jpg">
+     <img src="eye shadow.jfif">
+     <img src="wipes.jfif">
+     <img src="Mascara.jfif">
+     <img src="Brush.jfif">
+     <img src="Blush.jfif">
+     <img src="Contour.jfif">
+     <img src="foundation.jfif">
+     <img src="settting powder.jfif">
+     <img src="spray.jfif">
+     <img src="concealer.jfif">
+     <img src="highlighter.jfif"> 
+     <img src="bronzer.jfif">
+     <img src="Primer.jfif">
+     <img src="neutral.jfif">
+     <img src="pencil.png">
+     <img src="nude.jfif"> 
+    <img src="stippling.jfif">
+    <img src="toner.jfif">
+    <img src="mirror.jfif">
+    <img src="brightener.jfif"> 
+    <img src="gloss2.jfif">
+    <img src="nail polish.jfif">
+    <img src="remover.jfif">
+     <img src="balm.jfif">
+     <img src="wash.jfif">
+     <img src="lip liners.jfif">
+     <img src="applicator.jfif">
+     
+     
+    </head>
+</html>
